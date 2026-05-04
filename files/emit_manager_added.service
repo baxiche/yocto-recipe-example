@@ -1,0 +1,11 @@
+[Unit]
+Description=emit interfaces added
+After=dbus.service
+
+[Service]
+ExecStart=/usr/bin/emit_signal
+Type=dbus
+BusName=emit.signal
+
+[Install]
+WantedBy=multi-user.target

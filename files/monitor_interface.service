@@ -1,0 +1,11 @@
+[Unit]
+Description=hello world
+After=dbus.service
+
+[Service]
+ExecStart=/usr/bin/hello
+Type=dbus
+BusName=hello.world
+
+[Install]
+WantedBy=multi-user.target
